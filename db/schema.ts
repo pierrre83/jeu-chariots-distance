@@ -1,0 +1,4 @@
+import {integer,sqliteTable,text,uniqueIndex} from "drizzle-orm/sqlite-core";
+export const rooms=sqliteTable("rooms",{code:text("code").primaryKey(),createdAt:text("created_at").notNull()});
+export const players=sqliteTable("players",{id:integer("id").primaryKey({autoIncrement:true}),roomCode:text("room_code").notNull(),name:text("name").notNull(),token:text("token").notNull(),score:integer("score").notNull().default(0),answered:integer("answered").notNull().default(0),finished:integer("finished").notNull().default(0)},t=>[uniqueIndex("players_token_idx").on(t.token)]);
+export const answers=sqliteTable("answers",{id:integer("id").primaryKey({autoIncrement:true}),playerId:integer("player_id").notNull(),questionId:integer("question_id").notNull(),correct:integer("correct").notNull()},t=>[uniqueIndex("answers_player_question_idx").on(t.playerId,t.questionId)]);
