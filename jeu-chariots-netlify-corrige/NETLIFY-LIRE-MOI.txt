@@ -1,0 +1,14 @@
+INSTALLATION SUR NETLIFY
+
+1. Décompressez ce fichier ZIP.
+2. Ouvrez Netlify et choisissez « Add new project ».
+3. Importez le dossier dans un dépôt GitHub, puis connectez ce dépôt à Netlify.
+4. Netlify détectera automatiquement netlify.toml et lancera la construction.
+5. Une fois le site publié, partagez son adresse avec les joueurs.
+
+Le jeu fonctionne sur iPhone, Android, Windows et Ubuntu.
+Jusqu’à 12 joueurs rejoignent la même table avec un code à 6 chiffres.
+Chaque joueur reçoit 30 questions dans un ordre différent.
+
+Important : un simple glisser-déposer du ZIP dans Netlify Drop ne suffit pas,
+car le jeu utilise une fonction Netlify et Netlify Blobs pour synchroniser les joueurs.
